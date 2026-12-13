@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting NBA Team Success | Dylan Djoko</title>
+<meta name="description" content="Data project: three-point shooting and winning across a decade of NBA games.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<nav><div class="wrap">
+  <a class="name" href="index.html"><span>&#10022;</span> Dylan Djoko</a>
+  <div class="links">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</div></nav>
+<div class="wrap">
+<a class="back" href="index.html#projects">&larr; Back to projects</a>
+<section style="padding-top:10px"><article class="case">
+    <h3 class="page-title">Predicting NBA Team Success</h3>
+    <div class="meta">Team of 5 &middot; My role: led analysis, wrote the research report, produced the narrated video</div>
+    <div class="tags"><span class="tag">Data analysis</span><span class="tag">Regression</span><span class="tag">Research report</span><span class="tag">Teamwork</span></div>
+    <div class="btns">
+      <a class="btn" href="https://drive.google.com/file/d/1brhHhVZ7bRViV-XwL2tHiBtLrJ-WVWCu/view" target="_blank" rel="noopener">&#9654; Watch the presentation</a>
+      <a class="btn" href="https://github.com/ddjoko-source/nba-success-prediction" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
+
+    <h4>Question</h4>
+    <p>Over the 2010s, NBA teams took far more three-pointers. Does shooting threes well actually make a team win more, and does taking more of them help on its own?</p>
+
+    <h4>Data</h4>
+    <p>As a team, we cleaned and joined game-level data covering about 12,000 games from 2010 to 2019 into 300 team-seasons.</p>
+    <div class="stats">
+      <div class="stat"><b>+89%</b><span>three-point attempts per game over the decade (18.0 to 34.1)</span></div>
+      <div class="stat"><b>~35.5%</b><span>league accuracy, flat the whole decade</span></div>
+    </div>
+
+    <h4>Findings</h4>
+    <div class="stats">
+      <div class="stat"><b>r = 0.53</b><span>three-point % vs. win %</span></div>
+      <div class="stat"><b>~28% vs ~4%</b><span>variation in winning explained by accuracy vs. volume</span></div>
+      <div class="stat"><b>R&sup2; = 0.75</b><span>model predicting unseen seasons (2021&ndash;2023)</span></div>
+    </div>
+    <p>Winning teams took about as many threes as losing teams but made 1.5 percentage points more of them. Accuracy stayed significant after controlling for two-point shooting and defense (p &lt; 0.001), and the link held steady across the decade. In short: making threes mattered far more than taking them.</p>
+    <p>We checked the models over 500 repeated train/test splits so the results didn't hinge on one lucky split.</p>
+
+    <h4>Communicating it</h4>
+    <p>I wrote the final research report and produced our audio-narrated video presentation, explaining the findings for a non-technical audience.</p>
+
+    <div class="role"><b>My role:</b> I led the analysis and organized the team's workflow. The team cleaned the data together; I wrote the report and made the video.</div>
+    <div class="shows">
+      <div><b>Communication</b>Turned regression results into a report and a narrated video anyone could follow.</div>
+      <div><b>Teamwork</b>Organized how a team of 5 split and combined the work.</div>
+      <div><b>Data analysis</b>Separated shot volume from shot quality and tested whether it held up on new seasons.</div>
+    </div>
+  </article></section><div class="next"><a href="self-checkout-redesign.html">&larr; Self-Checkout</a></div>
+<footer id="contact">
+  <p>Dylan Djoko &middot; Data Science and Cognitive Science, UC San Diego</p>
+  <a href="mailto:drkdjoko27@gmail.com">drkdjoko27@gmail.com</a>
+  <a href="mailto:ddjoko@ucsd.edu">ddjoko@ucsd.edu</a>
+  <a href="https://www.linkedin.com/in/dylanryandjoko">LinkedIn</a>
+  <a href="https://github.com/ddjoko-source">GitHub</a>
+</footer>
+</div>
+<script src="stars.js"></script>
+</body>
+</html>

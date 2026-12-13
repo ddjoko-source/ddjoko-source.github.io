@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Designing for Error: Self-Checkout | Dylan Djoko</title>
+<meta name="description" content="Case study: observations and interviews on self-checkout errors, and a redesign.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<nav><div class="wrap">
+  <a class="name" href="index.html">Dylan Djoko</a>
+  <div class="links">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</div></nav>
+<div class="wrap">
+<a class="back" href="index.html#projects">&larr; Back to projects</a>
+<section style="padding-top:10px"><article class="case">
+    <h3 class="page-title">Designing for Error: Self-Checkout Kiosks</h3>
+    <div class="info">
+      <div><b>Role</b>Conducted 3 interviews; observations, error analysis and redesign with the team</div>
+      <div><b>Tools</b>Shared interview spreadsheet, Zoom</div>
+      <div><b>Team</b>Team of 4, joint work on each section</div>
+    </div>
+    <div class="toc"><a href="#problem">Problem</a><a href="#research">Research</a><a href="#findings">Findings</a><a href="#design">Design</a><a href="#conclusion">Conclusion</a></div>
+
+    <h4 id="problem">Problem</h4>
+    <p>Our group wanted to study the self-checkout kiosks that were located at Ralphs supermarket to see how customers would be interacting with the machines and identify the potential usability problems. The goal was to see if customers could complete their purchase smoothly or whether they faced difficulties that made the process more difficult.</p>
+    <p>After conducting the first 5 interviews, we hypothesized that customers wanted to choose self-checkout as an option because they expect it to be much faster and more convenient than the guided checkout, especially if they were purchasing fewer items.</p>
+
+    <h4 id="research">Research</h4>
+    <p>Our group conducted in person interviews both inside and outside of Ralphs at the Shops at La Jolla Village. We each interviewed 3 people making a total of 12 observations and 12 interviews.</p>
+    <p>We would all observe each candidate together, then during interviews the 3 non-interviewees would separately transcribe the conversation to ensure that we don&rsquo;t make mistakes. We checked to ensure that each of the 3 transcriptions we took were identical before filling in the spreadsheet. We asked the same questions in the same order for all twelve interviewees.</p>
+
+    <h4 id="findings">Findings</h4>
+    <div class="stats">
+      <div class="stat"><b>11 / 12</b><span>said speed drives the choice to use self-checkout</span></div>
+      <div class="stat"><b>6 / 12</b><span>had scanning failures</span></div>
+      <div class="stat"><b>5 / 12</b><span>had bagging-area problems</span></div>
+      <div class="stat"><b>3 / 12</b><span>had checkout stopped completely</span></div>
+    </div>
+    <p>Using Norman&rsquo;s seven stages of action, most of the errors we observed happened in two places. The first is the execution stages, which include scanning, bagging and paying. The second is the evaluation stages, where users try to work out whether the kiosk registered what they did.</p>
+    <ul>
+      <li>Ambiguous scanner feedback</li>
+      <li>No clear signifier for barcode placement</li>
+      <li>Poor mapping of the physical layout</li>
+      <li>Overly strict weight-sensor interlock</li>
+      <li>Information that relies on knowledge in the head</li>
+      <li>Long touchscreen sequences</li>
+    </ul>
+    <p>When the scanner gives the same beep for different situations, users cannot tell whether their actions have registered, making the gulf of evaluation bigger. However, when errors require employee assistance, users have to stop and wait, defeating the main reason they chose self-checkout.</p>
+    <figure>
+      <img src="img/checkout-screen.jpg" alt="Annotated photo of the self-checkout screen">
+      <figcaption>Annotated kiosk screen: unclear feedback after each scan.</figcaption>
+    </figure>
+
+    <h4 id="design">Design</h4>
+    <p>Participant #6 explained, &ldquo;Sometimes if I accidentally scan an item twice then it malfunctions and a representative needs to come.&rdquo;</p>
+    <ul>
+      <li>Our redesign adds a highlighted &ldquo;Last scanned&rdquo; section, a duplicate-scan warning, and an undo/remove button.</li>
+      <li>We propose a larger scanning area, a lit barcode-orientation target, and clearer success/failure messages.</li>
+      <li>We would arrange the kiosk in the order customers naturally complete checkout: scanner &rarr; bagging area &rarr; card reader.</li>
+      <li>We propose a larger, higher shelf, clearer separation between scanned and unscanned items, and a bag dispenser near the bagging area.</li>
+      <li>We propose a persistent language button with language names displayed in their own writing systems.</li>
+      <li>We propose fewer routine confirmation screens and a persistent &ldquo;Pay now&rdquo; button.</li>
+    </ul>
+    <div class="two">
+      <figure>
+        <img src="img/checkout-redesign-sketch.jpg" alt="Hand sketch of the redesigned self-checkout kiosk">
+        <figcaption>Redesign sketch.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/checkout-designspace.jpg" alt="Design-space chart of loss prevention versus speed for Ralphs, Whole Foods, Uniqlo RFID and the redesign">
+        <figcaption>Design space: loss prevention vs. speed and user autonomy.</figcaption>
+      </figure>
+    </div>
+
+    <h4 id="conclusion">Conclusion</h4>
+    <p>Overall, the slips come mostly from the physical design, which are unclear signifiers, poor visibility of the system&rsquo;s mode, and areas that look alike. The mistakes come from gaps between users&rsquo; mental models and the kiosk&rsquo;s conceptual model, caused by unfamiliar layouts and language.</p>
+    <p>Our redesign improves speed and autonomy from 4 to 7 through self-service undo, duplicate-scan warnings, and easier error recovery. Loss prevention decreases from 8 to 7 because customers have more control over transaction corrections. Ergonomics improves from 3 to 8 through a larger bagging shelf and a left-to-right checkout flow. Compactness decreases from 7 to 5 because these changes require more floor space.</p>
+
+    <div class="shows">
+      <div><b>Analysis</b>Classified each error as a slip or a mistake and weighed loss prevention against speed in the redesign.</div>
+      <div><b>Field Observation</b>Watched 12 shoppers check out, noting scanning, bagging, payment and calls for help.</div>
+      <div><b>Data Validation</b>Three teammates transcribed each interview separately, and we checked the versions matched before logging them.</div>
+    </div>
+  </article></section><div class="next"><a href="desk-redesign.html">&larr; Lecture Hall Desks</a><a href="nba-success-prediction.html">Next: NBA project &rarr;</a></div>
+<footer id="contact">
+  <p>Dylan Djoko &middot; Data Science and Cognitive Science, UC San Diego</p>
+  <a href="mailto:drkdjoko27@gmail.com">drkdjoko27@gmail.com</a>
+  <a href="mailto:ddjoko@ucsd.edu">ddjoko@ucsd.edu</a>
+  <a href="https://www.linkedin.com/in/dylanryandjoko">LinkedIn</a>
+  <a href="https://github.com/ddjoko-source">GitHub</a>
+</footer>
+</div>
+<script src="stars.js"></script>
+</body>
+</html>

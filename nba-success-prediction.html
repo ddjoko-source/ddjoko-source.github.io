@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting NBA Team Success | Dylan Djoko</title>
+<meta name="description" content="Data project: three-point shooting and winning across a decade of NBA games.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<nav><div class="wrap">
+  <a class="name" href="index.html">Dylan Djoko</a>
+  <div class="links">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</div></nav>
+<div class="wrap">
+<a class="back" href="index.html#projects">&larr; Back to projects</a>
+<section style="padding-top:10px"><article class="case">
+    <h3 class="page-title">Predicting NBA Team Success</h3>
+    <div class="info">
+      <div><b>Role</b>Led analysis, organized the team's workflow, wrote the research report, made the narrated video</div>
+      <div><b>Tools</b>Python (pandas, NumPy, statsmodels, scikit-learn, matplotlib, seaborn), Jupyter</div>
+      <div><b>Team</b>Team of 5</div>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://drive.google.com/file/d/1brhHhVZ7bRViV-XwL2tHiBtLrJ-WVWCu/view" target="_blank" rel="noopener">&#9654; Watch the presentation</a>
+      <a class="btn" href="https://github.com/ddjoko-source/nba-success-prediction" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
+    <div class="toc"><a href="#abstract">Abstract</a><a href="#question">Research Question</a><a href="#background">Background</a><a href="#hypothesis">Hypothesis</a><a href="#data">Data</a><a href="#results">Results</a><a href="#conclusion">Discussion and Conclusion</a></div>
+
+    <h4 id="abstract">Abstract</h4>
+    <p>The NBA's "three-point revolution" saw teams' three-point attempts rise dramatically, but it is unclear if shooting more threes actually translates into winning, and prominent former players have criticized the three-point-heavy style as weakening the game. These findings suggest that throughout the three-point revolution, making threes was what mattered for winning, not taking them. However, our observational analysis cannot establish that making threes causes teams to win.</p>
+
+    <h4 id="question">Research Question</h4>
+    <p>Central: How much of NBA teams' winning percentage in the 2010s is predicted by their three-point shooting?</p>
+    <ul>
+      <li>Q1 - Is three-point volume (3PA) a better predictor of win percentage than three-point accuracy (3P%)?</li>
+      <li>Q2 - Did the strength of three-point shooting as a predictor change throughout the decade?</li>
+      <li>Q3 - Does the relationship hold if a potential confounder, two-point shooting, is held constant?</li>
+    </ul>
+
+    <h4 id="background">Background and Prior Work</h4>
+    <p>The average number of three point attempts per game for a team since 2002 in the NBA has increased from 15 to 35. Yet, the three point percentage rate has remained largely the same.</p>
+    <p>In a 2022 study published in the Journal of Human Kinetics, researchers Huancheng Gou and Hui Zhang analyzed NBA regular season data from 2009-2010 through 2018-2019 to look at the relationship between offensive shooting and winning probability. This raises an important question for our project - is it shooting more threes or making more threes that results in wins?</p>
+
+    <h4 id="hypothesis">Hypothesis</h4>
+    <p>We hypothesize that three-point shooting accuracy is significantly more impactful for predicting a team's success than three-point shooting volume. This suggests that three-point shooting volume alone does not predict a team's success if the shots do not go in.</p>
+
+    <h4 id="data">Data</h4>
+    <p>We ended up merging the two datasets into one cleaned dataset with one row for each team per season we observed with all the variables we needed to assess our research question. We used the 2010s data to answer our research questions, then tested a predictive model on the 2021-22 and 2022-23 seasons.</p>
+    <div class="stats">
+      <div class="stat"><b>300</b><span>team-seasons, 2010&ndash;11 to 2019&ndash;20</span></div>
+      <div class="stat"><b>+89%</b><span>three-point attempts per game (18.0 to 34.1)</span></div>
+      <div class="stat"><b>35.5%</b><span>league accuracy, flat the whole decade</span></div>
+    </div>
+
+    <h4 id="results">Results</h4>
+    <div class="stats">
+      <div class="stat"><b>r = 0.53 vs 0.15</b><span>accuracy vs. volume, correlation with win %</span></div>
+      <div class="stat"><b>~28% vs ~4%</b><span>variation in winning explained on unseen teams</span></div>
+      <div class="stat"><b>R&sup2; = 0.75</b><span>shooting + defense model on 2021&ndash;23</span></div>
+    </div>
+    <p>Winning teams and losing teams attempt nearly the same number of threes per game (25.1 vs. 24.1), but winning teams shoot 1.5 percentage points higher from three (36.2% vs. 34.7%).</p>
+    <p>Per standard deviation, accuracy matters about 3.5 times as much as volume. Even as attempts nearly doubled, how strongly accuracy was tied to winning stayed about the same.</p>
+    <p>With only 60 test rows, a single split is very noisy: depending on which teams land in the test set, the same model can look good or bad. So we repeat the split 500 times and report the average test score and the range of the middle 95% of splits.</p>
+
+    <h4 id="conclusion">Discussion and Conclusion</h4>
+    <p>Our project shows that the three-point revolution changed how teams play, but not what wins games. Shooting more threes is neither a positive nor a negative for teams; the value of threes depends on whether a team can make them.</p>
+    <p>Our analysis is observational and thus cannot prove that improving a team&rsquo;s three-point accuracy will cause them to win more games&mdash;it only shows that three-point accuracy predicts winning.</p>
+
+    <div class="shows">
+      <div><b>Research Writing</b>Wrote the final research report, from the abstract through the discussion and limitations.</div>
+      <div><b>Visualization</b>Made the charts for our presentation slideshow.</div>
+      <div><b>Science Communication</b>Made the narrated video that explains the findings for a general audience.</div>
+    </div>
+  </article></section><div class="next"><a href="self-checkout-redesign.html">&larr; Self-Checkout</a></div>
+<footer id="contact">
+  <p>Dylan Djoko &middot; Data Science and Cognitive Science, UC San Diego</p>
+  <a href="mailto:drkdjoko27@gmail.com">drkdjoko27@gmail.com</a>
+  <a href="mailto:ddjoko@ucsd.edu">ddjoko@ucsd.edu</a>
+  <a href="https://www.linkedin.com/in/dylanryandjoko">LinkedIn</a>
+  <a href="https://github.com/ddjoko-source">GitHub</a>
+</footer>
+</div>
+<script src="stars.js"></script>
+</body>
+</html>
